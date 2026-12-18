@@ -15,14 +15,14 @@ async function startServer() {
 
   app.set('trust proxy', 1);
 
-  // Baseline security headers (avoiding X-Frame-Options so AI Studio preview iframe works cleanly)
+  // Baseline security headers 
   app.use((_req, res, next) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
     next();
   });
 
-  // Strict origin-checked CORS for API (no wildcard on authenticated routes)
+  // Strict origin-checked CORS for API 
   app.use('/api', (req, res, next) => {
     const origin = req.headers.origin;
     const allowedOrigins = [
