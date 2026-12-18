@@ -1,0 +1,6 @@
+{
+  "name": "Habesha Coffee House",
+  "description": "Luxury Ethiopian specialty coffee house, 3D coffee ceremony experience, origin explorer, online store, reservations, and operations dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

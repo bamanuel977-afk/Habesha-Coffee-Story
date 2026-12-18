@@ -1,0 +1,1011 @@
+MASTER DEVELOPMENT PROMPT: PREMIUM ETHIOPIAN COFFEE HOUSE WEBSITE
+1. YOUR ROLE
+Act as a senior full-stack software engineer, creative director, UI/UX designer, 3D web developer, animation specialist, database architect, and e-commerce systems engineer.
+Your task is to design and develop a complete, modern, premium Ethiopian coffee house website with a fully functional online shop, immersive 3D cinematic experience, customer accounts, booking system, and professional administration dashboard.
+This must be a real, functional, production-oriented web application, NOT a static HTML landing page, UI demonstration, or collection of nonfunctional buttons.
+The website must combine:
+- Ethiopian coffee culture and heritage.
+- Modern luxury coffee branding.
+- Cinematic storytelling.
+- Interactive 3D animations.
+- Professional e-commerce functionality.
+- Real backend and database integration.
+- Responsive desktop, laptop, tablet, and mobile experiences.
+Do not skip any section or functionality described below.
+2. BRAND IDENTITY AND CREATIVE DIRECTION
+Working brand name: HABESHA COFFEE HOUSE.
+Brand positioning:
+A premium Ethiopian coffee house celebrating Ethiopian coffee origins, traditional coffee ceremonies, authentic hospitality, and exceptional coffee experiences.
+Visual direction:
+Luxury Ethiopian heritage combined with modern cinematic web design.
+Color palette:
+- Deep coffee brown: #21170F
+- Rich espresso: #3D281B
+- Warm gold: #D7B98A
+- Cream: #F4EFE5
+- Forest green: #334536
+- Soft beige: #E3D8C7
+Typography:
+- Elegant serif typography for major headings.
+- Modern sans-serif typography for body content.
+- Large editorial headlines.
+- Carefully designed spacing and readable content.
+Use subtle Ethiopian-inspired geometric and textile patterns. Do not overload the interface with decorations.
+Brand atmosphere:
+Warm, elegant, authentic, cultural, welcoming, sophisticated, premium.
+The website should look like a high-end international specialty coffee brand while retaining a recognizable Ethiopian identity.
+Create a proper logo, favicon, brand identity, typography system, buttons, icons, reusable components, and design tokens.
+Do not use generic coffee shop templates.
+3. MOST IMPORTANT FEATURE: CINEMATIC 3D COFFEE CEREMONY HOMEPAGE
+Build a full-screen cinematic homepage hero.
+The main visual must feature an adult Habesha woman wearing beautiful traditional Ethiopian clothing performing a traditional coffee ceremony.
+The central action:
+1. The woman is seated in a traditional Ethiopian coffee ceremony environment.
+2. She holds a traditional black clay jebena.
+3. She gradually lifts the jebena.
+4. She tilts it to pour coffee.
+5. Coffee flows naturally into a small traditional finjal cup.
+6. Steam rises gently.
+7. She finishes serving the coffee.
+The scene must feel like a premium commercial video.
+Visual elements:
+- Habesha woman in traditional white Ethiopian dress with elegant woven embroidery.
+- Traditional jebena.
+- Finjal coffee cups.
+- Mesob.
+- Roasted coffee beans.
+- Traditional coffee ceremony decorations.
+- Soft incense smoke.
+- Warm cinematic lighting.
+- Beautiful depth of field.
+- Natural and authentic Ethiopian surroundings.
+Do not use an inaccurate or culturally insensitive representation of Ethiopian traditions.
+3.1 Scroll-controlled animation
+Implement a real continuous image-sequence or video-scrubbing animation.
+Use:
+- HTML5 Canvas for rendering image sequences.
+- GSAP for timeline control.
+- GSAP ScrollTrigger for scroll interaction.
+- Three.js for additional 3D elements and camera effects.
+Preferred animation pipeline:
+- Obtain a real filmed or properly generated 3–5 second coffee ceremony video.
+- Use consistent camera positioning.
+- Extract approximately 60–100 optimized WebP frames.
+- Preload the most important frames.
+- Load remaining frames progressively.
+- Render frames to a canvas.
+- Synchronize animation progress with scroll progress.
+Behavior:
+- Scrolling down advances the coffee ceremony.
+- Scrolling upward reverses it.
+- Animation must be continuous and smooth.
+- Avoid sudden jumps between frames.
+- Preserve the correct aspect ratio.
+- Keep the woman, jebena, and coffee cup visible.
+- Handle different screen sizes and image cropping correctly.
+Do not create fake human movement using simple CSS transformations.
+If no video or image sequence is available, build the animation system with clearly documented replaceable assets and a visually polished temporary fallback. Do not pretend a static image is a completed animation.
+3.2 Cursor-driven 3D effects
+Implement:
+- Mouse-controlled subtle camera rotation.
+- Mouse-controlled X/Y parallax.
+- Foreground, midground, and background depth.
+- Smooth easing.
+- Natural perspective movement.
+- Subtle lighting response.
+- Floating atmospheric particles.
+- Gentle steam animation.
+- Interactive 3D coffee equipment where appropriate.
+Do not rotate the entire human scene aggressively.
+The animation must feel elegant, cinematic, and realistic.
+3.3 Homepage content
+Main headline:
+"More Than Coffee. A Taste of Ethiopia."
+Supporting text:
+"Experience the warmth, heritage, and exceptional taste of Ethiopian coffee."
+Primary button:
+"Explore Our Coffee"
+Secondary button:
+"Discover Our Story"
+Additional content:
+- Scroll indicator.
+- Brand introduction.
+- Featured coffee collections.
+- Coffee origin highlights.
+- Traditional ceremony introduction.
+- Customer testimonials.
+- Featured products.
+- Coffee house experience.
+- Newsletter subscription.
+- Professional footer.
+3.4 Continuous homepage transition
+Use a pinned/sticky hero animation during the introductory scroll sequence.
+As visitors scroll:
+- The coffee ceremony progresses.
+- Supporting text changes smoothly.
+- Content transitions appear over the scene.
+- The scene gradually releases into the next section.
+- The featured coffee products become visible.
+Do not keep the entire website permanently pinned.
+Make the experience smooth and intuitive.
+4. WEBSITE NAVIGATION AND GLOBAL COMPONENTS
+Create professional responsive navigation.
+Desktop navigation:
+- Home
+- Our Coffee
+- Coffee Experience
+- Our Story
+- Locations
+- Journal
+- Contact
+- Account
+- Shopping Cart
+Requirements:
+- Transparent navigation over the hero.
+- Elegant background transition when scrolling.
+- Sticky navigation where appropriate.
+- Smooth dropdown menus.
+- Mobile hamburger navigation.
+- Shopping cart count indicator.
+- Account access.
+- Active page indicators.
+- Keyboard-accessible navigation.
+Create reusable:
+- Header.
+- Footer.
+- Buttons.
+- Product cards.
+- Product galleries.
+- Modal dialogs.
+- Notification system.
+- Loading indicators.
+- Form components.
+- Breadcrumbs.
+- Pagination.
+- Search.
+- Empty states.
+- Error states.
+All buttons must have real actions.
+5. OUR COFFEE — COMPLETE ONLINE STORE
+Create a professional specialty coffee marketplace.
+Coffee categories
+Include:
+- Yirgacheffe.
+- Sidama.
+- Guji.
+- Harar.
+- Limu.
+- Ethiopian coffee beans.
+- Ground coffee.
+- Coffee equipment.
+- Traditional jebena and finjal sets.
+- Coffee gift packages.
+- Specialty coffee collections.
+Products must be managed dynamically through the backend.
+Do not permanently hardcode the product catalog.
+Product listing
+Each product must support:
+- Product name.
+- Product images.
+- Product description.
+- Origin.
+- Region.
+- Farm or supplier information where verified.
+- Roast level.
+- Processing method.
+- Flavor notes.
+- Weight.
+- Available sizes.
+- Price.
+- Stock quantity.
+- Category.
+- Featured status.
+- Availability.
+- Product rating.
+- Customer reviews.
+Product interface
+Create:
+- Professional product cards.
+- Image hover effects.
+- Product image zoom.
+- Favorite button.
+- Add to Cart.
+- Quick View.
+- Category filtering.
+- Price filtering.
+- Search.
+- Sorting.
+- Pagination or load more.
+Product detail page
+Include:
+1. Large image gallery.
+2. Image zoom.
+3. Product title.
+4. Price.
+5. Origin information.
+6. Coffee description.
+7. Flavor profile.
+8. Roast level.
+9. Processing method.
+10. Weight selection.
+11. Quantity selector.
+12. Stock availability.
+13. Add to Cart.
+14. Buy Now.
+15. Reviews and ratings.
+16. Related products.
+17. Delivery information.
+Coffee Origin Explorer
+Build an interactive Ethiopian coffee origin explorer.
+Show verified coffee-producing regions including:
+- Yirgacheffe.
+- Sidama.
+- Guji.
+- Harar.
+- Limu.
+When a user selects a region, show:
+- Location.
+- Coffee characteristics.
+- Available products from that region.
+- Processing methods.
+- Flavor profiles.
+- Verified origin information.
+Use an interactive map where practical.
+Never invent farm names, altitudes, certifications, or sourcing claims.
+6. COFFEE EXPERIENCE — ETHIOPIAN TRADITION
+Create a dedicated page explaining the traditional Ethiopian coffee ceremony.
+Sections:
+- Introduction to the ceremony.
+- Traditional coffee preparation.
+- Roasting coffee beans.
+- Grinding coffee.
+- Preparing coffee in the jebena.
+- Serving coffee.
+- The three traditional rounds: Abol, Tona, and Baraka.
+- Traditional equipment.
+- Cultural significance.
+- Coffee ceremony gallery.
+Interactive functionality:
+- Rotatable 3D jebena.
+- Zoom and inspect functionality.
+- Interactive finjal.
+- Clickable coffee equipment.
+- Animated coffee preparation sequence.
+- Information popups.
+- Traditional ceremony videos.
+- Book a coffee ceremony button.
+Make the experience educational, authentic, and visually attractive.
+7. OUR STORY — BRAND AND HERITAGE
+Create a professional storytelling page.
+Include:
+- Brand introduction.
+- Ethiopian coffee history.
+- Coffee origins.
+- Coffee farmers and producers.
+- Ethiopian coffee traditions.
+- Brand mission.
+- Brand vision.
+- Quality commitment.
+- Why customers should choose this coffee house.
+Use:
+- Full-width photography.
+- Cinematic video sections.
+- Scroll-triggered animations.
+- Large editorial typography.
+- Horizontal storytelling transitions.
+- Subtle parallax.
+Keep content manageable through the admin dashboard.
+Only display verified business and sourcing claims.
+8. LOCATIONS — PHYSICAL COFFEE HOUSE
+Create a dedicated physical coffee house page.
+Features:
+- Coffee house interior gallery.
+- Exterior gallery.
+- Business address.
+- Google Maps integration.
+- Opening hours.
+- Contact information.
+- Available services.
+- Table reservation.
+- Private coffee ceremony booking.
+- Special events.
+- Customer experience photos.
+Customers must be able to submit reservations.
+Reservation fields:
+- Customer name.
+- Phone number.
+- Email.
+- Date.
+- Time.
+- Number of guests.
+- Reservation type.
+- Special requests.
+Implement validation, booking confirmation, and admin management.
+Prevent double bookings using server-side availability checks.
+9. JOURNAL — BLOG AND COFFEE EDUCATION
+Create a professional article and blog system.
+Categories:
+- Ethiopian coffee culture.
+- Coffee origins.
+- Coffee preparation.
+- Coffee roasting.
+- Coffee recipes.
+- Coffee education.
+- Company news.
+- New products.
+- Coffee events.
+Features:
+- Article listing.
+- Article detail page.
+- Featured image.
+- Author.
+- Publication date.
+- Category.
+- Search.
+- Related articles.
+- Social sharing.
+- SEO-friendly URLs.
+- Reading-time indicator.
+Admins must be able to create, edit, publish, unpublish, and delete articles.
+10. SHOPPING CART
+Build a real persistent shopping cart.
+Features:
+- Add products.
+- Remove products.
+- Change quantities.
+- Select product sizes or variants.
+- Update totals automatically.
+- Calculate subtotal.
+- Calculate applicable discounts.
+- Calculate delivery fees.
+- Show final total.
+- Persist cart for logged-in customers.
+- Support guest shopping carts if enabled.
+- Synchronize carts after login.
+Validate prices and inventory on the backend.
+Never trust client-side prices.
+11. CHECKOUT AND PAYMENTS
+Create a secure multi-step checkout.
+Customer information:
+- Full name.
+- Phone number.
+- Email.
+- Delivery address.
+- City.
+- Additional delivery instructions.
+Delivery:
+- Home delivery.
+- Store pickup.
+- Delivery fee calculation.
+- Delivery availability.
+- Order notes.
+Payment options:
+- Telebirr, subject to supported merchant API integration.
+- CBE Birr, subject to supported merchant API integration.
+- Bank transfer.
+- Cash on delivery, if enabled.
+Important payment requirements:
+- Use official provider integrations.
+- Never request customer banking passwords or PINs.
+- Never store sensitive payment credentials.
+- Verify payment confirmations on the server.
+- Handle payment failures.
+- Handle duplicate callbacks safely.
+- Maintain payment transaction records.
+- Do not mark an order paid based only on a frontend success message.
+Create an order confirmation page and customer notification system.
+Use ETB as the default local currency, with optional configurable international currencies.
+Do not fake successful payment transactions.
+12. CUSTOMER ACCOUNT SYSTEM
+Implement secure authentication.
+Features:
+- Registration.
+- Login.
+- Logout.
+- Password reset.
+- Email verification where configured.
+- Profile management.
+- Phone number.
+- Delivery addresses.
+- Order history.
+- Order details.
+- Order tracking.
+- Favorite products.
+- Product reviews.
+- Booking history.
+- Newsletter preferences.
+Use secure password hashing and appropriate session or token management.
+Do not expose sensitive customer data.
+13. ORDER MANAGEMENT AND DELIVERY
+Order lifecycle:
+1. Order received.
+2. Payment pending.
+3. Payment confirmed.
+4. Preparing order.
+5. Ready for delivery.
+6. Out for delivery.
+7. Delivered.
+8. Cancelled or refunded where applicable.
+Features:
+- Order reference number.
+- Order history.
+- Status tracking.
+- Delivery information.
+- Customer notifications.
+- Admin status changes.
+- Order search.
+- Order filters.
+- Order exports.
+Ensure all status changes are recorded with timestamps.
+14. COFFEE GIFT BUILDER
+Create a custom coffee gift experience.
+Customers can:
+- Select coffee beans.
+- Select coffee sizes.
+- Select traditional cups.
+- Select gift packaging.
+- Add personalized messages.
+- Choose gift quantities.
+- Preview their selection.
+- Add the complete gift package to the cart.
+Calculate the total using actual product prices.
+15. COFFEE SUBSCRIPTION SYSTEM
+Allow customers to subscribe to recurring coffee deliveries.
+Features:
+- Weekly subscriptions.
+- Monthly subscriptions.
+- Select coffee type.
+- Select weight.
+- Select delivery address.
+- View upcoming deliveries.
+- Pause subscriptions.
+- Cancel subscriptions.
+- Update subscription preferences.
+Only activate automatic recurring payments when supported payment integrations and customer authorization are available.
+16. CUSTOMER REVIEWS AND TESTIMONIALS
+Implement:
+- Product reviews.
+- Star ratings.
+- Review descriptions.
+- Verified-purchase indicators.
+- Review moderation.
+- Customer testimonials.
+- Admin approval.
+Prevent duplicate and abusive reviews.
+17. CONTACT AND CUSTOMER SUPPORT
+Create:
+- Contact form.
+- Business email.
+- Business phone.
+- WhatsApp contact button.
+- Social media links.
+- Business address.
+- FAQ section.
+- Customer support messages.
+Store contact submissions securely and allow admins to manage them.
+Add WhatsApp ordering as an optional alternative, without replacing the actual shopping system.
+18. NEWSLETTER AND PROMOTIONS
+Features:
+- Email subscription.
+- Newsletter management.
+- Discount codes.
+- Promotional banners.
+- Featured offers.
+- Coupon expiration.
+- Minimum order conditions.
+- Usage limits.
+- Admin-managed campaigns.
+Respect customer consent and provide unsubscribe functionality.
+19. ADMIN DASHBOARD — COMPLETE BUSINESS MANAGEMENT
+Create a separate protected admin application.
+Design:
+Professional premium dashboard with coffee-inspired branding.
+Sidebar:
+- Overview.
+- Products.
+- Categories.
+- Inventory.
+- Orders.
+- Customers.
+- Bookings.
+- Reviews.
+- Journal.
+- Promotions.
+- Payments.
+- Deliveries.
+- Subscriptions.
+- Gift packages.
+- Messages.
+- Website content.
+- Reports.
+- Staff management.
+- Settings.
+Dashboard overview
+Show:
+- Total sales.
+- Today's revenue.
+- Monthly revenue.
+- Total orders.
+- Pending orders.
+- Completed orders.
+- Total customers.
+- Popular products.
+- Low-stock products.
+- Recent transactions.
+- Booking statistics.
+- Revenue charts.
+- Sales trends.
+Product management
+Admins can:
+- Create products.
+- Edit products.
+- Delete products.
+- Upload multiple images.
+- Change prices.
+- Change descriptions.
+- Manage variants.
+- Manage inventory.
+- Set featured products.
+- Publish and unpublish products.
+Order management
+Admins can:
+- View all orders.
+- Search orders.
+- Filter by status.
+- View customer details according to permissions.
+- Change order status.
+- Verify payment records.
+- Assign deliveries.
+- Print order summaries.
+- Export reports.
+Inventory management
+Implement:
+- Stock quantities.
+- Stock adjustment.
+- Low-stock alerts.
+- Out-of-stock status.
+- Stock movement history.
+- Inventory reports.
+Booking management
+Admins can:
+- View reservations.
+- Approve bookings.
+- Reject bookings.
+- Reschedule bookings.
+- Cancel bookings.
+- View guest numbers.
+- Manage availability.
+- Prevent conflicting reservations.
+Journal management
+Admins can:
+- Create articles.
+- Edit articles.
+- Upload cover images.
+- Manage categories.
+- Publish articles.
+- Schedule publication if supported.
+- Delete articles.
+Website content management
+Allow administrators to update:
+- Homepage headlines.
+- Hero video.
+- Hero images.
+- Homepage sections.
+- Featured products.
+- Brand story.
+- Contact details.
+- Business opening hours.
+- Location information.
+- Promotional banners.
+- Footer information.
+Do not require editing source code for ordinary content changes.
+Staff roles and permissions
+Create role-based access control:
+Owner:
+- Full access.
+Manager:
+- Products.
+- Orders.
+- Inventory.
+- Bookings.
+- Reports.
+Staff:
+- Order processing.
+- Booking management.
+- Limited customer information.
+Protect administrative APIs with server-side permission checks.
+20. RESPONSIVE DESIGN — ALL DEVICES
+The website must be responsive across:
+Desktop:
+1920 × 1080 and larger.
+Laptop:
+1366 × 768 and 1440 × 900.
+Tablet:
+768–1024 pixels.
+Mobile:
+360–430 pixels and other common phone widths.
+Desktop requirements:
+- Full cinematic hero.
+- Horizontal navigation.
+- Advanced 3D effects.
+- Multi-column product grids.
+- Rich image galleries.
+- Smooth scrolling.
+Laptop requirements:
+- Properly scaled hero.
+- No clipped subjects.
+- Compact navigation.
+- Optimized animation quality.
+Tablet requirements:
+- Touch support.
+- Compact menus.
+- Two-column product layout where appropriate.
+- Reduced 3D complexity.
+Mobile requirements:
+- Portrait video or optimized image sequence.
+- Touch-controlled animation.
+- Mobile navigation.
+- Single-column product listing.
+- Large touch-friendly buttons.
+- Accessible cart.
+- Fast-loading content.
+- Properly scaled images.
+- Simplified transitions.
+Never simply shrink the desktop design.
+Create a mobile-first responsive fallback for the cinematic experience.
+21. PERFORMANCE AND ACCESSIBILITY
+Performance requirements:
+- Optimize WebP and AVIF images.
+- Compress videos.
+- Lazy-load below-the-fold media.
+- Preload critical hero assets.
+- Load image sequences progressively.
+- Use responsive image sources.
+- Avoid unnecessary React re-renders.
+- Optimize Three.js rendering.
+- Dispose of unused 3D resources.
+- Pause expensive animation when appropriate.
+- Respect reduced-motion preferences.
+- Avoid unnecessary dependencies.
+- Use caching where appropriate.
+- Provide loading and error states.
+Accessibility:
+- Keyboard navigation.
+- Semantic HTML.
+- Accessible form labels.
+- Visible focus indicators.
+- Sufficient color contrast.
+- Screen-reader-friendly content.
+- Reduced-motion support.
+- Accessible menus and dialogs.
+Aim for excellent Core Web Vitals and smooth performance on ordinary laptops and Android phones.
+22. SEO AND MARKETING
+Implement:
+- Page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Twitter/X social metadata.
+- Canonical URLs.
+- Sitemap.xml.
+- Robots.txt.
+- Structured data for products and local businesses where appropriate.
+- Clean URLs.
+- Image alt text.
+- Optimized images.
+- Blog SEO.
+- Search-engine-friendly product pages.
+Create professional metadata for all public pages.
+23. TECHNOLOGY STACK
+Frontend:
+- React.
+- Vite.
+- TypeScript.
+- Tailwind CSS.
+- Three.js.
+- GSAP.
+- GSAP ScrollTrigger.
+- Framer Motion where appropriate.
+- React Router.
+- A suitable icon library.
+Backend:
+- Python.
+- FastAPI.
+- Pydantic.
+- SQLAlchemy.
+- Alembic migrations.
+Database:
+- PostgreSQL.
+Media storage:
+- ImageKit or Cloudinary.
+Additional:
+- Secure authentication.
+- REST APIs.
+- Environment variables.
+- API documentation.
+- Logging.
+- Error handling.
+- Database backups.
+Use stable compatible package versions and document the actual versions selected.
+Do not add unnecessary libraries when existing tools can handle the requirement.
+24. DATABASE DESIGN
+Create a properly normalized database.
+Include entities for:
+- Users.
+- Roles.
+- Permissions.
+- Customer profiles.
+- Addresses.
+- Products.
+- Product categories.
+- Product images.
+- Product variants.
+- Inventory.
+- Stock movements.
+- Cart.
+- Cart items.
+- Orders.
+- Order items.
+- Payments.
+- Payment transactions.
+- Delivery records.
+- Reservations.
+- Coffee ceremony bookings.
+- Reviews.
+- Favorites.
+- Blog articles.
+- Blog categories.
+- Coupons.
+- Promotions.
+- Gift packages.
+- Subscriptions.
+- Newsletter subscribers.
+- Contact messages.
+- Notifications.
+- Audit logs.
+- Website settings.
+Use:
+- Proper foreign keys.
+- Appropriate indexes.
+- Unique constraints.
+- Database transactions.
+- Timestamps.
+- Soft deletion where appropriate.
+- Appropriate data validation.
+Create migrations and database setup instructions.
+25. SECURITY REQUIREMENTS
+Implement:
+- Password hashing.
+- Secure authentication.
+- Role-based access control.
+- Server-side validation.
+- Rate limiting.
+- CORS configuration.
+- Secure file uploads.
+- File type validation.
+- File size limits.
+- Protection against SQL injection.
+- XSS prevention.
+- CSRF protection where applicable.
+- Secure environment configuration.
+- Payment verification.
+- Audit logging.
+- Appropriate data access restrictions.
+Never expose:
+- Secret API keys.
+- Database credentials.
+- Payment secrets.
+- Private user data.
+Do not place private API keys in frontend code.
+26. ARCHITECTURE AND PROJECT STRUCTURE
+Use a clean separation between frontend, backend, database, media assets, and deployment configuration.
+Suggested structure:
+habesha-coffee/
+frontend/
+src/
+components/
+pages/
+admin/
+animations/
+hooks/
+services/
+contexts/
+assets/
+styles/
+types/
+backend/
+app/
+models/
+schemas/
+routes/
+services/
+repositories/
+auth/
+middleware/
+core/
+main.py
+migrations/
+tests/
+media/
+documentation/
+deployment/
+README.md
+.env.example
+Adapt the structure when technically necessary, but preserve clean architecture.
+27. DEVELOPMENT AND EXECUTION REQUIREMENTS
+I am learning software engineering, so provide clear instructions.
+Explain:
+- Required software.
+- Node.js installation.
+- Python installation.
+- Virtual environment setup.
+- Dependency installation.
+- PostgreSQL setup.
+- Environment variable configuration.
+- Database creation.
+- Database migrations.
+- Backend execution.
+- Frontend execution.
+- Local development.
+- Testing.
+- Production deployment.
+Provide exact commands for Windows PowerShell.
+The project must run locally before deployment.
+Do not make deployment mandatory for basic functionality.
+Use .env.example and never include real secrets.
+28. TESTING REQUIREMENTS
+Write actual tests for:
+- Authentication.
+- Authorization.
+- Product APIs.
+- Product filtering.
+- Shopping cart.
+- Price calculation.
+- Inventory.
+- Order creation.
+- Payment verification.
+- Booking availability.
+- Customer accounts.
+- Admin permissions.
+- File uploads.
+Frontend testing:
+- Navigation.
+- Responsive layout.
+- Product interactions.
+- Cart.
+- Checkout.
+- Forms.
+- Animation loading.
+- Scroll reversal.
+- Mobile interactions.
+Fix errors rather than hiding them.
+29. IMPORTANT DEVELOPMENT RULES
+Follow these rules throughout implementation:
+1. Do not skip any required section.
+2. Do not remove existing functionality when improving the project.
+3. Do not replace real functionality with static mockups.
+4. Do not create buttons without working actions.
+5. Do not hardcode dynamic business data.
+6. Do not invent real products, payments, reviews, or customer orders.
+7. Do not fake successful API responses.
+8. Do not use placeholder payment success.
+9. Do not expose private credentials.
+10. Do not sacrifice mobile responsiveness for desktop effects.
+11. Do not overload the interface with animations.
+12. Do not use generic stock imagery as if it were authentic company photography.
+13. Clearly identify temporary assets and replaceable media.
+14. Keep frontend and backend properly connected.
+15. Validate important operations on the backend.
+16. Preserve all implemented features during subsequent improvements.
+17. Maintain readable, modular, documented code.
+18. Do not stop after generating the homepage.
+If an external service requires credentials or merchant approval, implement its integration interface safely, document the setup, and clearly identify the remaining configuration. Never fabricate credentials or claim the integration is operational without verification.
+30. IMPLEMENTATION WORKFLOW
+Build the project in the following order
+- Inspect the environment.
+- Establish the project architecture.
+- Set up the frontend.
+- Establish the brand design system.
+- Build navigation and responsive layouts.
+- Build the cinematic homepage.
+- Implement image-sequence animation.
+- Implement GSAP ScrollTrigger.
+- Implement cursor-controlled effects.
+- Implement mobile fallback.
+- Build all public website pages.
+- Build coffee collections.
+- Build product details.
+- Build interactive coffee experience.
+- Build locations and booking pages.
+- Build journal and contact pages.
+- Build FastAPI backend.
+- Create PostgreSQL schema.
+- Implement migrations.
+- Implement authentication.
+- Implement product and category APIs.
+- Implement cart.
+- Implement checkout.
+- Implement payment integration.
+- Implement orders.
+- Implement delivery.
+- Implement reservations.
+- Implement customer accounts.
+- Build admin dashboard.
+- Implement inventory.
+- Implement analytics.
+- Implement website content management.
+- Implement staff roles.
+- Implement reports.
+- Add gift builder.
+- Add subscriptions.
+- Add reviews.
+- Add newsletter.
+- Add promotions.
+- 
+- Test all functionality.
+- Optimize performance.
+- Test desktop, laptop, tablet, and mobile.
+- Fix bugs.
+- Write complete documentation.
+- Prepare production deployment.
+31. FINAL DELIVERY REQUIREMENTS
+The finished project must contain:
+1. Complete responsive public website.
+2. Cinematic coffee ceremony homepage.
+3. Scroll-controlled animation.
+4. Mouse-controlled 3D effects.
+5. Mobile touch experience.
+6. Full coffee shop.
+7. Product details.
+8. Coffee origin explorer.
+9. Coffee experience page.
+10. Brand story.
+11. Physical coffee house locations.
+12. Reservations and bookings.
+13. Journal and blog.
+14. Customer accounts.
+15. Shopping cart.
+16. Secure checkout.
+17. Payment integration architecture.
+18. Order management.
+19. Delivery management.
+20. Customer reviews.
+21. Gift builder.
+22. Coffee subscriptions.
+23. Newsletter and promotions.
+24. Contact and WhatsApp support.
+25. Complete admin dashboard.
+26. Inventory management.
+27. Sales analytics.
+28. Website content management.
+29. Staff permissions.
+30. PostgreSQL database.
+31. FastAPI backend.
+32. Frontend/backend integration.
+33. Automated tests.
+34. Security protections.
+35. SEO.
+36. Performance optimization.
+37. Windows PowerShell setup instructions.
+38. Complete README.
+39. Environment variable template.
+40. Production deployment instructions.
+32. YOUR FIRST TASK
+Before implementing anything, inspect the available working directory and determine whether this is a new or existing project.
+If it is an existing project:
+- Inspect its architecture.
+- Understand its dependencies.
+- Preserve working functionality.
+- Identify incomplete features.
+- Avoid overwriting existing user data.
+If it is a new project:
+- Establish the architecture described above.
+Then provide a short implementation assessment and begin building the actual application.
+Do not spend the entire session writing a plan. Start implementing the project after the initial assessment.
+Work systematically, test each major feature, and report:
+- What you implemented.
+- What works.
+- What remains.
+- Any required external configuration.
+- Exact commands to run the project.
+The ultimate goal is a beautiful, reliable, fully functional Ethiopian coffee house platform with an unforgettable cinematic 3D coffee ceremony experience.
+QUALITY STANDARD: Premium international coffee brand, authentic Ethiopian identity, excellent user experience, real e-commerce functionality, and production-oriented engineering. build like the chess game using good templates and don't skip any section make it in detail with good and real animation and 3d motion inspire from the game
