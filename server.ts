@@ -45,7 +45,7 @@ async function startServer() {
 
   app.use(express.json({ limit: '1mb' }));
 
-  // Rate limiting on API endpoints
+  // rate limiting on the Api
   const apiLimiter = rateLimit({
     windowMs: 15 * 60 * 1000,
     max: 300,
